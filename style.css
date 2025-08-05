@@ -16,34 +16,36 @@ body {
 
 
 .box {
-  width: 20%;              /* ~3 boxes per row (plus spacing) */
-  min-width: 300px;        /* prevents them from getting too small on small screens */
-  height: 150px;
-  background-color: navy;
-  opacity: 0.5;
+  width: 30%;
+  min-width: 300px;
+  height: auto;
+  background-color: rgba(0, 0, 128, 0.6); /* navy with transparency */
   color: white;
-  padding: 20px;
+  padding: 0;
+  margin-bottom: 20px;
   border: 2px solid white;
   border-radius: 10px;
   transition: transform 0.3s ease;
+  overflow: hidden;
+  text-align: center;
 }
 
 .box:hover {
-  transform: scale(1.1);
+  transform: scale(1.05);
 }
 
-.image-container {
-  width: 20%;
-  height: 150px;
-  min-width: 300px;
-  max-width: 1300px;
 
-}
-
-.image-container img{
+.box img {
   width: 100%;
-  height: 100%;
-  object-fit: fill;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid white;
+}
+
+.box p {
+  padding: 10px;
+  margin: 0;
+  font-size: 1.2em;
 }
 
 .search {
